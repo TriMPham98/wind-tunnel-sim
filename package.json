@@ -1,0 +1,21 @@
+{
+  "name": "wind-tunnel-sim",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Real-time 2D wind tunnel — Lattice-Boltzmann (D2Q9) solver in WebGPU compute shaders.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@webgpu/types": "^0.1.51",
+    "typescript": "^5.4.5",
+    "vite": "^5.2.11"
+  },
+  "dependencies": {
+    "lil-gui": "^0.19.2"
+  }
+}

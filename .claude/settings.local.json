@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /Users/trimpham98/repos/wind-tunnel-sim log --oneline -20)"
+    ]
+  }
+}
